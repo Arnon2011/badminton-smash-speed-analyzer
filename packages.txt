@@ -1,0 +1,4 @@
+# Mandatory for OpenCV Headless on Linux Containers
+libgl1
+libgomp1
+libstdc++6
